@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="150" viewBox="0 0 495 150" role="img" aria-label="Chess rating card">
-<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}</style>
-<rect x=".5" y=".5" width="494" height="149" rx="8" fill="#050811" stroke="#1a2a3a"/>
-<text x="22" y="34" font-size="15" font-weight="600" fill="#ffffff">&gt; Live chess rating</text>
-<line x1="22" y1="46" x2="473" y2="46" stroke="#1a2a3a"/>
-<text x="247" y="92" text-anchor="middle" font-size="14" fill="#7d92a1">Updates automatically every 3 hours.</text>
-<text x="247" y="114" text-anchor="middle" font-size="12" fill="#7d92a1">Run the "Update chess card" workflow once to fill it.</text>
-</svg>

@@ -24,37 +24,4 @@
 Red team learner and developer who plays CTFs and chess. I build tools, break things in labs, and write down what I learn.
 Everything I've earned, with certificates and CTF scoreboards side by side, lives on my **[portfolio site](https://fireclashing.github.io)**.
 
-## `> red team skill matrix`
-
-Self-assessed, intermediate level:
-
-```text
-Scripting                 ███████░░░  
-Web pentesting            ███████░░░  
-Reverse Eng.              ██████░░░░  
-Recon & OSINT             █████░░░░░  
-Post-exploitation         ███░░░░░░░  
-Privilege escalation      ███░░░░░░░  
-Evasion & payload basics  ███░░░░░░░  
-Active Directory attacks  █░░░░░░░░░  
-```
-
-<sub>Tools:</sub>
-<br>
-<img src="https://img.shields.io/badge/Nmap-050811?style=flat-square&labelColor=ff4d5e&color=050811" alt="Nmap"> <img src="https://img.shields.io/badge/Burp%20Suite-050811?style=flat-square&labelColor=ff4d5e&color=050811" alt="Burp Suite"> <img src="https://img.shields.io/badge/Curl-050811?style=flat-square&labelColor=ff4d5e&color=050811" alt="Curl"> <img src="https://img.shields.io/badge/Hydra-050811?style=flat-square&labelColor=ff4d5e&color=050811" alt="Hydra"> <img src="https://img.shields.io/badge/Gobuster-050811?style=flat-square&labelColor=ff4d5e&color=050811" alt="Gobuster"> <img src="https://img.shields.io/badge/SQLmap-050811?style=flat-square&labelColor=ff4d5e&color=050811" alt="SQLmap"> <img src="https://img.shields.io/badge/John%20%2F%20Hashcat-050811?style=flat-square&labelColor=ff4d5e&color=050811" alt="John / Hashcat"> <img src="https://img.shields.io/badge/Arch%20Linux-050811?style=flat-square&labelColor=ff4d5e&color=050811" alt="Arch Linux"> <img src="https://img.shields.io/badge/Wireshark-050811?style=flat-square&labelColor=5aa9ff&color=050811" alt="Wireshark"> <img src="https://img.shields.io/badge/Python-050811?style=flat-square&labelColor=ff4d5e&color=050811" alt="Python"> <img src="https://img.shields.io/badge/Bash-050811?style=flat-square&labelColor=ff4d5e&color=050811" alt="Bash">
-<br>
-<sub><img src="https://img.shields.io/badge/-red%20team-050811?style=flat-square&labelColor=ff4d5e" alt="red"> offensive &nbsp; <img src="https://img.shields.io/badge/-blue%20team-050811?style=flat-square&labelColor=5aa9ff" alt="blue"> defensive / analysis</sub>
-
-## `> achievements`
-
-| | Achievement | By | Year |
-|---|---|---|---|
-| CTF | **NX-BLACKOUT_CTF** | NEXPLOIT | 2026 |
-| CTF | **SLAY_CTF** | Jalpaiguri Government Engineering College | 2026 |
-| Cert | **TryHackMe: Cyber Security 101** | TryHackMe | 2026 |
-| Cert | **TryHackMe: Pre Security** | TryHackMe | 2026 |
-| Code | **Code Auction** | IEEE GTB4CEC | 2026 |
-
-Certificates and proof: **[fireclashing.github.io/certificates](https://fireclashing.github.io/certificates.html)**
-
 
