@@ -29,14 +29,14 @@ Everything I've earned, with certificates and CTF scoreboards side by side, live
 Self-assessed, intermediate level:
 
 ```text
-Scripting                 ███████░░░  70%
-Web pentesting            ███████░░░  70%
-Reverse Eng.              ██████░░░░  60%
-Recon & OSINT             █████░░░░░  50%
-Post-exploitation         ███░░░░░░░  35%
-Privilege escalation      ███░░░░░░░  30%
-Evasion & payload basics  ███░░░░░░░  30%
-Active Directory attacks  █░░░░░░░░░  10%
+Scripting                 ███████░░░  
+Web pentesting            ███████░░░  
+Reverse Eng.              ██████░░░░  
+Recon & OSINT             █████░░░░░  
+Post-exploitation         ███░░░░░░░  
+Privilege escalation      ███░░░░░░░  
+Evasion & payload basics  ███░░░░░░░  
+Active Directory attacks  █░░░░░░░░░  
 ```
 
 <sub>Tools:</sub>
@@ -57,21 +57,4 @@ Active Directory attacks  █░░░░░░░░░  10%
 
 Certificates and proof: **[fireclashing.github.io/certificates](https://fireclashing.github.io/certificates.html)**
 
-## `> chess`
 
-<a href="https://www.chess.com/member/fire_clashing"><img src="assets/chess.svg" alt="Live chess rating of fire_clashing" width="495"></a>
-
-## `> github stats`
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=FireClashing&show_icons=true&include_all_commits=true&hide_rank=false&bg_color=050811&title_color=1de9c8&text_color=d7e3ea&icon_color=1de9c8&border_color=1a2a3a" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FireClashing&layout=compact&langs_count=6&bg_color=050811&title_color=1de9c8&text_color=d7e3ea&icon_color=1de9c8&border_color=1a2a3a" alt="Top languages">
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com/?user=FireClashing&background=050811&ring=1de9c8&fire=ff4d5e&currStreakLabel=1de9c8&sideLabels=d7e3ea&currStreakNum=ffffff&sideNums=ffffff&dates=7d92a1&stroke=1a2a3a&border=1a2a3a" alt="GitHub streak">
-</p>
-
----
-
-<div align="center"><sub>Profile README. The chess card is rebuilt every 3 hours by a GitHub Action.</sub></div>
